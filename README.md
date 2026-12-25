@@ -42,7 +42,7 @@ Solutions live on each repo's `solution` branch. Don't look until you've submitt
 | 7–15 | Pair | Ask for hints, debugging help and review after your own first attempt | Paste a ticket in and submit the output |
 | 16–20 | Build | Use Claude and Claude Code to plan, build, test and review | Ship code you can't explain; commit API keys |
 
-Every project README includes an AI log. Use [templates/AI_LOG_TEMPLATE.md](templates/AI_LOG_TEMPLATE.md).
+Every project README includes an AI log: what you asked AI, what you kept and what you changed.
 
 ## Project briefs
 
@@ -60,13 +60,6 @@ Most weekly challenges live in their own repo (see the schedule). These two are 
 - [Developer CV template](careers/cv-template.md)
 - [Mock interview question set](careers/mock-interview-questions.md), with a feedback sheet
 - [90-day learning plan](careers/90-day-learning-plan.md), filled in on demo day
-- [Demo day run sheet](demo-day/run-sheet.md): programme, roles, guest list and invitation
-
-## Templates
-
-- [Challenge ticket](templates/TICKET_TEMPLATE.md): how every weekly challenge is written
-- [Project README](templates/PROJECT_README_TEMPLATE.md): use it for every project you submit
-- [AI log](templates/AI_LOG_TEMPLATE.md): what you asked AI, what you kept, what you changed
 
 ## Tools to install before week 1
 

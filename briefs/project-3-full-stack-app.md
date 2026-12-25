@@ -61,7 +61,7 @@ Both are fine. See the week 15 slides ("Express or Next.js for Project 3?"). If 
 - [ ] Passwords never stored in plain text; secrets only in `.env`, with a `.env.example` committed
 - [ ] At least 5 automated tests (Vitest, with Supertest for an Express API)
 - [ ] A seed script with demo users for each role
-- [ ] A README with setup steps, API documentation (or a list of pages and actions for Next.js) and an [AI log](../templates/AI_LOG_TEMPLATE.md)
+- [ ] A README with setup steps, API documentation (or a list of pages and actions for Next.js) and an AI log: what you asked AI, what you kept and what you changed
 
 Deploying is not required this week. You'll deploy this app in week 18.
 

@@ -33,7 +33,7 @@ Some starting points:
 - [ ] At least one AI feature built with the Claude API, called only from the server
 - [ ] Automated tests, and CI on GitHub Actions that runs them on every pull request
 - [ ] Deployed on Vercel (and Railway if you have a separate API or database) with a live URL
-- [ ] A README with setup steps, API docs if you have an API, and an [AI log](../templates/AI_LOG_TEMPLATE.md)
+- [ ] A README with setup steps, API docs if you have an API, and an AI log: what you asked AI, what you kept and what you changed
 - [ ] A 5-minute demo-day presentation
 
 ### How you work

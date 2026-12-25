@@ -53,7 +53,7 @@ You may suggest your own idea instead. Get it approved at kickoff, and make sure
 - [ ] Data saved in `localStorage` and loaded again when the page opens
 - [ ] No errors in the browser console
 - [ ] A clean commit history: small commits with messages that say what changed
-- [ ] A README with screenshots ([template](../templates/PROJECT_README_TEMPLATE.md))
+- [ ] A README with screenshots
 - [ ] Deployed to GitHub Pages
 
 ## Stretch goals (only after every requirement is done)

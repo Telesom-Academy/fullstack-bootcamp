@@ -38,7 +38,7 @@ The same landing page, looking the same at 375, 768 and 1280 px, rebuilt in Reac
 
 - [ ] All acceptance criteria met
 - [ ] Code pushed to your fork, on a branch, with a pull request open
-- [ ] README updated: what it does, how to run it, the live link, and your [AI log](../templates/AI_LOG_TEMPLATE.md)
+- [ ] README updated: what it does, how to run it, the live link, and your AI log (what you asked AI, what you kept and what you changed)
 
 ## Out of scope
 

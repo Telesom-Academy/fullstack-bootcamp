@@ -55,7 +55,7 @@ You may use another free public API. Check at kickoff that it works from the bro
 - [ ] Saved items (favourites, read later, reading list) kept in `localStorage`
 - [ ] A 404 page for unknown URLs
 - [ ] Deployed to Vercel
-- [ ] A README with a screenshot and an [AI log](../templates/AI_LOG_TEMPLATE.md)
+- [ ] A README with a screenshot and an AI log: what you asked AI, what you kept and what you changed
 
 ## Stretch goals
 
