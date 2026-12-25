@@ -48,6 +48,20 @@ Every project README includes an AI log. Use [templates/AI_LOG_TEMPLATE.md](temp
 
 One project at the end of each section: [Project 1](briefs/project-1-interactive-web-app.md) (week 6), [Project 2](briefs/project-2-react-typescript-app.md) (week 10), [Project 3](briefs/project-3-full-stack-app.md) (week 15), [Project 4](briefs/project-4-ai-feature.md) (week 17) and the [capstone](briefs/capstone.md) (weeks 18–20). All briefs: [briefs/](briefs/README.md).
 
+## Tickets
+
+Most weekly challenges live in their own repo (see the schedule). These two are written here:
+
+- [Week 1: Your developer profile](tickets/week-01-profile-readme.md)
+- [Week 8: Iftiin Solar landing page, in React](tickets/week-08-landing-page-react.md)
+
+## Careers (weeks 19–20)
+
+- [Developer CV template](careers/cv-template.md)
+- [Mock interview question set](careers/mock-interview-questions.md), with a feedback sheet
+- [90-day learning plan](careers/90-day-learning-plan.md), filled in on demo day
+- [Demo day run sheet](demo-day/run-sheet.md): programme, roles, guest list and invitation
+
 ## Templates
 
 - [Challenge ticket](templates/TICKET_TEMPLATE.md): how every weekly challenge is written
